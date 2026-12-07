@@ -11,10 +11,11 @@
           "packageName": "org.fdroid.fdroid",
           "name": "F-Droid",
           "targets": [
-            {
-              "version": null,
-              "isExperimental": false
-            }
+            { "version": "2.0.3", "isExperimental": false },
+            { "version": "2.0.2", "isExperimental": false },
+            { "version": "2.0.1", "isExperimental": false },
+            { "version": "2.0.0", "isExperimental": false },
+            { "version": null, "isExperimental": false }
           ]
         }
       ]
@@ -28,10 +29,11 @@
           "packageName": "org.fdroid.fdroid",
           "name": "F-Droid",
           "targets": [
-            {
-              "version": null,
-              "isExperimental": false
-            }
+            { "version": "2.0.3", "isExperimental": false },
+            { "version": "2.0.2", "isExperimental": false },
+            { "version": "2.0.1", "isExperimental": false },
+            { "version": "2.0.0", "isExperimental": false },
+            { "version": null, "isExperimental": false }
           ]
         }
       ]

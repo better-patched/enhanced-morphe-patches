@@ -12,11 +12,17 @@ import androidx.compose.runtime.getValue
 import app.fdroidbackends.extension.InstallBackendPrefs
 import me.zhanghai.compose.preference.preference
 import me.zhanghai.compose.preference.preferenceCategory
+import java.lang.ref.WeakReference
 
 object SettingsHook {
 
+    @Volatile
+    private var lastScopeRef: WeakReference<LazyListScope>? = null
+
     @JvmStatic
     fun addInstallerSettings(scope: LazyListScope, context: Context) {
+        if (lastScopeRef?.get() === scope) return
+        lastScopeRef = WeakReference(scope)
         InstallBackendPrefs.ensureLoaded(context)
         val ru = InstallBackendPrefs.isRussian(context)
         scope.preferenceCategory(
