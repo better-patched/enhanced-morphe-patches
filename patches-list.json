@@ -1,6 +1,6 @@
 {
   "NOTE": "Automatically updated by semantic-release (release.yml).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "patches": [
     {
       "name": "Selectable install backends & Material 3 UI",
@@ -11,11 +11,26 @@
           "packageName": "org.fdroid.fdroid",
           "name": "F-Droid",
           "targets": [
-            { "version": "2.0.3", "isExperimental": false },
-            { "version": "2.0.2", "isExperimental": false },
-            { "version": "2.0.1", "isExperimental": false },
-            { "version": "2.0.0", "isExperimental": false },
-            { "version": null, "isExperimental": false }
+            {
+              "version": "2.0.3",
+              "isExperimental": false
+            },
+            {
+              "version": "2.0.2",
+              "isExperimental": false
+            },
+            {
+              "version": "2.0.1",
+              "isExperimental": false
+            },
+            {
+              "version": "2.0.0",
+              "isExperimental": false
+            },
+            {
+              "version": null,
+              "isExperimental": false
+            }
           ]
         }
       ]
@@ -29,11 +44,26 @@
           "packageName": "org.fdroid.fdroid",
           "name": "F-Droid",
           "targets": [
-            { "version": "2.0.3", "isExperimental": false },
-            { "version": "2.0.2", "isExperimental": false },
-            { "version": "2.0.1", "isExperimental": false },
-            { "version": "2.0.0", "isExperimental": false },
-            { "version": null, "isExperimental": false }
+            {
+              "version": "2.0.3",
+              "isExperimental": false
+            },
+            {
+              "version": "2.0.2",
+              "isExperimental": false
+            },
+            {
+              "version": "2.0.1",
+              "isExperimental": false
+            },
+            {
+              "version": "2.0.0",
+              "isExperimental": false
+            },
+            {
+              "version": null,
+              "isExperimental": false
+            }
           ]
         }
       ]
