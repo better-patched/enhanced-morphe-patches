@@ -1,3 +1,9 @@
+## [1.1.0](https://github.com/better-patched/fdroid-enhanced-morphe-patch/compare/v1.0.1...v1.1.0) (2026-12-07)
+
+### New Features
+
+* add Aurora Store AMOLED theme and Dhizuku installer patches ([d3852ec](https://github.com/better-patched/fdroid-enhanced-morphe-patch/commit/d3852ecb39f3aa70415d78f45018a6c4f693a951))
+
 ## [1.0.1](https://github.com/better-patched/fdroid-enhanced-morphe-patch/compare/v1.0.0...v1.0.1) (2026-12-07)
 
 ### Bug Fixes
