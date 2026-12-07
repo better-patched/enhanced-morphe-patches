@@ -1,0 +1,40 @@
+{
+  "NOTE": "Automatically updated by semantic-release (release.yml).",
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "Selectable install backends & Material 3 UI",
+      "description": "Adds Session, Legacy (with manual installer picker), Shizuku/Sui, Dhizuku (Device Owner), and Root install backends, auto-install on updates, Material 3 settings UI, and Dark (AMOLED) theme.",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "org.fdroid.fdroid",
+          "name": "F-Droid",
+          "targets": [
+            {
+              "version": null,
+              "isExperimental": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Droid-ify repositories",
+      "description": "Syncs and adds repositories from Droid-ify (enabling default-enabled repos like IzzyOnDroid while adding additional repos disabled by default).",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "org.fdroid.fdroid",
+          "name": "F-Droid",
+          "targets": [
+            {
+              "version": null,
+              "isExperimental": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
