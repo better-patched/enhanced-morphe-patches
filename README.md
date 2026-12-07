@@ -1,6 +1,6 @@
-# F-Droid Enhanced (Morphe Patches)
+# F-Droid & Aurora Store Enhanced (Morphe Patches)
 
-Morphe `.mpp` patches for the official **F-Droid 2.0+** client (`org.fdroid.fdroid`).
+Morphe `.mpp` patches for **F-Droid 2.0+** (`org.fdroid.fdroid`) and **Aurora Store** (`com.aurora.store`).
 
 ## Features
 

@@ -67,6 +67,48 @@
           ]
         }
       ]
+    },
+    {
+      "name": "AMOLED theme",
+      "description": "Adds Dark (AMOLED) option to Aurora Store theme settings with pure #000000 black surfaces (supports Dynamic Colors and English/Russian).",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "com.aurora.store",
+          "name": "Aurora Store",
+          "targets": [
+            {
+              "version": "4.8.5",
+              "isExperimental": false
+            },
+            {
+              "version": null,
+              "isExperimental": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dhizuku & native installer picker",
+      "description": "Adds direct Dhizuku (Device Owner) installer with split APK & shared library support, silent background updates, and manual system installer picker.",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "com.aurora.store",
+          "name": "Aurora Store",
+          "targets": [
+            {
+              "version": "4.8.5",
+              "isExperimental": false
+            },
+            {
+              "version": null,
+              "isExperimental": false
+            }
+          ]
+        }
+      ]
     }
   ]
 }
