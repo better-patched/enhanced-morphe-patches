@@ -1,3 +1,9 @@
+## [1.1.1](https://github.com/better-patched/enhanced-morphe-patches/compare/v1.1.0...v1.1.1) (2026-12-08)
+
+### Bug Fixes
+
+* rename patch bundle to Enhanced Patches ([86a6660](https://github.com/better-patched/enhanced-morphe-patches/commit/86a66600e8c1dd2ef1f42757201bcd277858d613))
+
 ## [1.1.0](https://github.com/better-patched/enhanced-morphe-patches/compare/v1.0.1...v1.1.0) (2026-12-07)
 
 ### New Features
