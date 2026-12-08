@@ -1,4 +1,4 @@
-Enhanced Morphe Patches
+**Enhanced Morphe Patches**
 
 Morphe `.mpp` patches for **F-Droid 2.0+** (`org.fdroid.fdroid`) and **Aurora Store** (`com.aurora.store`), for now.
 
