@@ -11,7 +11,7 @@ Morphe `.mpp` patches for **F-Droid 2.0+** (`org.fdroid.fdroid`) and **Aurora St
   - **Dhizuku (Device Owner)** (silent background installation bypassing MIUI/HyperOS prompts + optional auto-install on discovered updates) (F-Droid & Aurora Store)
   - **Root (`su`)** (Magisk / KernelSU / APatch background installation) (F-Droid)
 - **Dark (AMOLED) Theme**:
-  - Adds **Dark (AMOLED)** native theme selector with pure `#000000` surfaces (supports Dynamic Colors and native English/Russian localization).
+  - Adds **Dark (AMOLED)** native theme selector with pure `#000000` surfaces (supports Dynamic Colors).
 - **Droid-ify Repositories (F-Droid)**:
   - Preloads/syncs repositories from Droid-ify (enabling default-enabled repositories such as IzzyOnDroid, while adding additional repositories disabled by default).
 
