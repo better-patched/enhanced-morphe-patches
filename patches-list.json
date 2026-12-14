@@ -109,6 +109,27 @@
           ]
         }
       ]
+    },
+    {
+      "name": "MicroG-RE & GmsCore support",
+      "description": "Allows signing in via MicroG-RE (ReVanced GmsCore & Morphe MicroG) alongside vanilla microG on non-rooted devices.",
+      "default": true,
+      "compatiblePackages": [
+        {
+          "packageName": "com.aurora.store",
+          "name": "Aurora Store",
+          "targets": [
+            {
+              "version": "4.8.5",
+              "isExperimental": false
+            },
+            {
+              "version": null,
+              "isExperimental": false
+            }
+          ]
+        }
+      ]
     }
   ]
 }
