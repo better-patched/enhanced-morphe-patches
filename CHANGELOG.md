@@ -1,3 +1,9 @@
+## [1.5.0](https://github.com/better-patched/enhanced-morphe-patches/compare/v1.4.0...v1.5.0) (2026-12-21)
+
+### New Features
+
+* add native Shevery API support for F-Droid and Aurora Store ([5a00221](https://github.com/better-patched/enhanced-morphe-patches/commit/5a00221fecef018497edd441c06b91def223ebf5))
+
 ## [1.4.0](https://github.com/better-patched/enhanced-morphe-patches/compare/v1.3.0...v1.4.0) (2026-12-18)
 
 ### New Features
