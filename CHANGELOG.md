@@ -1,3 +1,9 @@
+## [1.5.1](https://github.com/better-patched/enhanced-morphe-patches/compare/v1.5.0...v1.5.1) (2026-12-21)
+
+### Bug Fixes
+
+* avoid reused p0 register in Aurora Shevery permission hook ([322564e](https://github.com/better-patched/enhanced-morphe-patches/commit/322564e2259ecd5d00096c590307d747fd50d531))
+
 ## [1.5.0](https://github.com/better-patched/enhanced-morphe-patches/compare/v1.4.0...v1.5.0) (2026-12-21)
 
 ### New Features
