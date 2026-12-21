@@ -245,6 +245,13 @@ public final class AuroraSheveryBridge {
     }
 
     /**
+     * Zero-arg overload for bytecode hooks where coroutine R8 register allocation may reuse p0.
+     */
+    public static boolean maybeRequestSheveryPermission() {
+        return maybeRequestSheveryPermission(appContext);
+    }
+
+    /**
      * Hook before Aurora calls Shizuku.requireService().requestPermission(...).
      * Returns true if Shevery handled permission request directly.
      */

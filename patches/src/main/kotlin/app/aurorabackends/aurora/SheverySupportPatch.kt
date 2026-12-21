@@ -426,15 +426,6 @@ val sheverySupportPatch = bytecodePatch(
             }
 
             if (!hasMethodCall(reqPermMethod, SHEVERY_BRIDGE_CLASS, "maybeRequestSheveryPermission")) {
-                val vmField = classDefBy(reqPermMethod.definingClass).fields.first { it.type == vmClass.type }
-                val getCtxRef = reqInsns.firstNotNullOfOrNull { insn ->
-                    val mr = (insn as? ReferenceInstruction)?.reference as? MethodReference
-                    if (mr != null && mr.definingClass == vmClass.type && mr.returnType == "Landroid/content/Context;" && mr.parameterTypes == listOf(vmClass.type)) {
-                        mr
-                    } else {
-                        null
-                    }
-                }
                 val unitRef = reqInsns.asReversed().firstNotNullOfOrNull { insn ->
                     if (insn.opcode == Opcode.SGET_OBJECT) {
                         (insn as ReferenceInstruction).reference as FieldReference
@@ -442,7 +433,8 @@ val sheverySupportPatch = bytecodePatch(
                         null
                     }
                 }
-                // Insert right after Log.i(...) (before awaitingShizukuGrant / Shizuku.requireService().requestPermission())
+                // Insert right after Log.i(...) / awaitingShizukuGrant (before Shizuku.requireService().requestPermission()).
+                // Zero-arg call avoids referencing p0, which R8 may reuse for the Log tag String in coroutine bodies.
                 val reqCallIdx = (reqStrIdx + 1 until reqInsns.size).firstOrNull { idx ->
                     val mr = (reqInsns[idx] as? ReferenceInstruction)?.reference as? MethodReference
                     mr != null && mr.parameterTypes.isEmpty() && mr.returnType != "V" &&
@@ -451,14 +443,11 @@ val sheverySupportPatch = bytecodePatch(
                             nr?.parameterTypes?.isEmpty() == true && nr.returnType == "V"
                         } == true
                 }
-                if (getCtxRef != null && unitRef != null && reqCallIdx != null) {
+                if (unitRef != null && reqCallIdx != null) {
                     reqPermMethod.addInstructions(
                         reqCallIdx,
                         """
-                            iget-object v0, p0, ${vmField.definingClass}->${vmField.name}:${vmField.type}
-                            invoke-static {v0}, ${getCtxRef.definingClass}->${getCtxRef.name}(${vmClass.type})Landroid/content/Context;
-                            move-result-object v0
-                            invoke-static {v0}, $SHEVERY_BRIDGE_CLASS->maybeRequestSheveryPermission(Landroid/content/Context;)Z
+                            invoke-static {}, $SHEVERY_BRIDGE_CLASS->maybeRequestSheveryPermission()Z
                             move-result v0
                             if-eqz v0, :use_std_shizuku_perm
                             sget-object v0, ${unitRef.definingClass}->${unitRef.name}:${unitRef.type}
